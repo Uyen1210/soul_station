@@ -5,7 +5,7 @@ use Illuminate\Http\Request;
 use App\Models\User;
 use App\Models\Book;
 use App\Models\Borrow;
-use Carbon\Carbon;
+use Carbon\Carbon; 
 
 class AdminController extends Controller
 {
@@ -19,11 +19,13 @@ class AdminController extends Controller
         $borrowing = Borrow::where('status', 'borrowed')->count();
 
         $late = Borrow::where('status', 'borrowed')
-            ->where('due_date', '<', Carbon::now())
-            ->count();
+                      ->where('due_date', '<', Carbon::now())
+                      ->count();
         $late += Borrow::where('status', 'late')->count();
 
+
         $recentRequests = Borrow::with(['user', 'book'])->latest()->limit(5)->get();
+
         return view('admin.dashboard', compact('users', 'books', 'borrowing', 'late', 'recentRequests'));
     }
 
@@ -52,7 +54,7 @@ class AdminController extends Controller
             $borrow->save();
 
             $book = Book::find($borrow->book_id);
-            if ($book) {
+            if($book) {
                 $book->increment('quantity');
             }
             return redirect()->back()->with('success', 'Đã hủy yêu cầu!');
@@ -69,7 +71,7 @@ class AdminController extends Controller
             $borrow->save();
 
             $book = Book::find($borrow->book_id);
-            if ($book) {
+            if($book) {
                 $book->increment('quantity');
             }
             return redirect()->back()->with('success', 'Đã trả sách!');

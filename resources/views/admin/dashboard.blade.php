@@ -3,7 +3,6 @@
 @section('header', 'Tổng quan hệ thống')
 
 @section('content')
-    {{-- PHẦN 1: CÁC Ô THỐNG KÊ (Bấm vào được) --}}
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
         
         <a href="{{ route('admin.books.index') }}" class="block transform hover:scale-105 transition duration-300">
@@ -55,7 +54,6 @@
         </a>
     </div>
 
-    {{-- PHẦN 2: BẢNG MƯỢN GẦN ĐÂY --}}
     <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
         
         <div class="bg-white rounded-lg shadow-md p-6">

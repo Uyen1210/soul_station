@@ -18,7 +18,6 @@ return new class extends Migration {
             $table->date('due_date')->nullable();
             $table->date('real_return_date')->nullable();
             
-            // ĐÃ SỬA: Dùng string để thoải mái lưu chữ gì cũng được
             $table->string('status')->default('pending'); 
             
             $table->timestamps();

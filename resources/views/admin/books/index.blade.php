@@ -37,7 +37,6 @@
                     <tr>
                         <td class="px-5 py-5 border-b border-gray-200 bg-white text-sm">
                             @if($book->cover_image)
-                                {{-- Kiểm tra: Nếu link bắt đầu bằng 'http' (link online) thì giữ nguyên --}}
                                 <img src="{{ Str::startsWith($book->cover_image, 'http') ? $book->cover_image : asset($book->cover_image) }}"
                                     alt="{{ $book->title }}" class="w-12 h-16 object-cover rounded">
                             @else

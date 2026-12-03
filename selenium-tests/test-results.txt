@@ -1,0 +1,66 @@
+====================================
+ KET QUA KIEM THU SELENIUM
+ DU AN: SOUL STATION
+====================================
+Thoi gian: 08:57:59 3/12/2026
+Tong so test case: 7
+PASS: 6
+FAIL: 1
+====================================
+
+Test Case: TC01
+Mo ta: Tìm theo tên sách
+Tu khoa: Harry Potter
+Ket qua mong doi: 3
+Ket qua thuc te: 3
+Trang thai: PASS
+Chi tiet: Kết quả thực tế khớp với mong đợi
+------------------------------------
+Test Case: TC02
+Mo ta: Tìm theo tác giả
+Tu khoa: J.K. Rowling
+Ket qua mong doi: 3
+Ket qua thuc te: 3
+Trang thai: PASS
+Chi tiet: Kết quả thực tế khớp với mong đợi
+------------------------------------
+Test Case: TC03
+Mo ta: Tìm theo thể loại
+Tu khoa: Văn học nước ngoài
+Ket qua mong doi: 4
+Ket qua thuc te: 4
+Trang thai: PASS
+Chi tiet: Kết quả thực tế khớp với mong đợi
+------------------------------------
+Test Case: TC04
+Mo ta: Tìm một phần tên sách
+Tu khoa: Big Step
+Ket qua mong doi: 2
+Ket qua thuc te: 2
+Trang thai: PASS
+Chi tiet: Kết quả thực tế khớp với mong đợi
+------------------------------------
+Test Case: TC05
+Mo ta: Từ khóa không tồn tại
+Tu khoa: xyzabc123
+Ket qua mong doi: 0
+Ket qua thuc te: 0
+Trang thai: PASS
+Chi tiet: Kết quả thực tế khớp với mong đợi
+------------------------------------
+Test Case: TC06
+Mo ta: Để trống từ khóa
+Tu khoa: (để trống)
+Ket qua mong doi: 8
+Ket qua thuc te: 0
+Trang thai: FAIL
+Chi tiet: Tên sách còn thiếu: Không có
+------------------------------------
+Test Case: TC07
+Mo ta: Ký tự đặc biệt
+Tu khoa: @#$%^
+Ket qua mong doi: 0
+Ket qua thuc te: 0
+Trang thai: PASS
+Chi tiet: Kết quả thực tế khớp với mong đợi
+------------------------------------
