@@ -2,7 +2,7 @@
  KET QUA KIEM THU SELENIUM
  DU AN: SOUL STATION
 ====================================
-Thoi gian: 08:57:59 3/12/2026
+Thoi gian: 12:01:56 3/12/2026
 Tong so test case: 7
 PASS: 6
 FAIL: 1
